@@ -20,3 +20,4 @@ data/*.tmp
 .DS_Store
 Thumbs.db
 *.log
+data/manual-worklist.json
